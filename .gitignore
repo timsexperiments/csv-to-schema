@@ -1,0 +1,30 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Build output
+build/
+
+# Dependency directories (uncomment to ignore vendor directory)
+# vendor/
+
+# Go module cache
+# This is typically located in GOPATH/pkg/mod, but if you have
+# a local module cache within your project, you might want to ignore it.
+# .cache/
+
+# IDE and editor specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
